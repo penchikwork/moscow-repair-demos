@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Айплюс сервис: круглосуточный ремонт iPhone и MacBook у м. Спортивная</title>
+<meta name="description" content="Круглосуточная мастерская в Хамовниках: чистка iPhone и MacBook после воды, ремонт ноутбуков. Малая Пироговская, 27 к2, 5 минут от м. Спортивная.">
+<meta name="theme-color" content="#071116">
+<link rel="icon" href="data:,">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#071116;
+  --surface:#0E1D25;
+  --ink:#F1F6F9;
+  --muted:#93B0BE;
+  --line:#1C323E;
+  --call:#F07822;
+  --call-h:#FA8A38;
+  --tg:#38BDF8;
+  --tg-h:#7DD3FC;
+}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px;scroll-padding-bottom:92px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+h1,h2,h3{margin:0;line-height:1.14;letter-spacing:-.025em;font-weight:800}
+p{margin:0}
+a{color:var(--ink);text-underline-offset:.22em}
+a:hover{color:var(--tg)}
+a[href],button,label,select{cursor:pointer}
+button:disabled{cursor:not-allowed}
+:focus-visible{outline:3px solid var(--call);outline-offset:2px}
+svg{flex:none}
+
+.wrap{width:100%;max-width:1020px;margin:0 auto;padding:0 16px}
+.skip{position:absolute;left:12px;top:-80px;z-index:40;padding:10px 14px;background:var(--call);color:#0E1116;font-weight:700;text-decoration:none}
+.skip:focus{top:12px}
+
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px}
+.brand{font-size:1.0625rem;font-weight:800;letter-spacing:-.02em}
+.top-phone{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.top-phone:hover{color:var(--call)}
+
+.hero{padding:28px 0 36px;border-bottom:1px solid var(--line)}
+.hero-top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px;margin-bottom:14px}
+.hours-flag{font-size:1rem;font-weight:800;color:var(--call);letter-spacing:-.01em}
+.hero-rating{color:var(--muted);font-size:.9375rem;font-weight:600;text-decoration:none}
+.hero-rating b{color:var(--ink)}
+.hero-rating:hover{color:var(--ink);text-decoration:underline}
+.hero h1{font-size:clamp(1.8rem,1.25rem + 2.5vw,2.95rem);margin-bottom:14px;max-width:18ch}
+.lead{max-width:44em;color:var(--muted);margin-bottom:20px}
+.hero-where{margin-bottom:22px;padding-top:14px;border-top:1px solid var(--line);color:#CBD5E1;font-size:.9375rem;display:flex;flex-wrap:wrap;gap:6px 18px}
+.hero-where a{color:var(--tg);font-weight:600}
+
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.actions .btn-call{grid-column:1/-1}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:52px;padding:10px 16px;border:1.5px solid transparent;border-radius:10px;
+  font:700 .96875rem/1.2 inherit;text-align:center;text-decoration:none;
+}
+.btn svg{width:19px;height:19px}
+.btn:active{opacity:.9}
+.btn-call{background:var(--call);color:#0E1116}
+.btn-call:hover{background:var(--call-h);color:#0E1116}
+.btn-tg{background:var(--tg);color:#09131C}
+.btn-tg:hover{background:var(--tg-h);color:#09131C}
+.btn-wa{background:var(--surface);border-color:var(--line);color:var(--ink)}
+.btn-wa:hover{border-color:var(--muted);color:#fff}
+.btn-line{background:transparent;border-color:var(--muted);color:var(--ink)}
+.btn-line:hover{border-color:var(--ink);background:var(--ink);color:#0E1116}
+.btn:disabled{background:var(--surface);border-color:var(--line);color:#6B7280}
+
+.sec{padding:36px 0;border-bottom:1px solid var(--line)}
+.sec:last-of-type{border-bottom:0}
+.sec h2{font-size:clamp(1.35rem,1.15rem + 1vw,1.85rem);margin-bottom:6px}
+.sub{max-width:44em;color:var(--muted);font-size:.95rem;margin-bottom:18px}
+
+.tabs{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.tab{min-height:44px;padding:8px 0;border:0;border-bottom:2px solid transparent;background:none;color:var(--muted);font:700 .9375rem/1.2 inherit;margin-bottom:-1px}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--call)}
+
+.price-cols{display:grid;gap:26px}
+.tbl-group.is-hidden{display:none}
+.tbl-group h3{font-size:.875rem;color:var(--muted);margin-bottom:8px;text-transform:uppercase;letter-spacing:.05em}
+.tbl{width:100%;border-collapse:collapse;font-size:.96875rem}
+.tbl tr{border-bottom:1px solid var(--line)}
+.tbl td{padding:11px 0;vertical-align:baseline}
+.tbl td:last-child{text-align:right;white-space:nowrap;font-weight:800;color:var(--call);padding-left:16px;font-variant-numeric:tabular-nums}
+
+.order-sec{background:var(--surface)}
+.order-grid{display:grid;gap:22px}
+fieldset{min-width:0;margin:0 0 16px;padding:0;border:0}
+legend{margin-bottom:8px;padding:0;font-weight:700;font-size:.9375rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative;max-width:100%}
+.chip input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:6px 13px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font-size:.9375rem;font-weight:600;line-height:1.25}
+.chip:hover span{border-color:var(--muted)}
+.chip input:checked+span{border-color:var(--call);background:var(--call);color:#0E1116}
+.chip input:focus-visible+span{outline:3px solid var(--call);outline-offset:2px}
+.field-label{display:block;margin-bottom:6px;font-weight:700;font-size:.9375rem}
+.opt{color:var(--muted);font-weight:400}
+.input{width:100%;min-height:48px;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:1rem}
+.input::placeholder{color:#7B8596}
+.input:hover,.input:focus{border-color:var(--muted)}
+.preview{margin:16px 0 14px;padding:14px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.preview-label{margin-bottom:4px;font-size:.8125rem;font-weight:700;color:var(--muted)}
+.msg{white-space:pre-line;font-size:.9375rem}
+.msg.is-empty{color:var(--muted)}
+.err{margin-bottom:12px;padding:10px 12px;border-left:3px solid #F87171;background:#2A1517;color:#FECACA;font-weight:600;font-size:.9375rem}
+.form-actions{display:flex;flex-wrap:wrap;gap:10px}
+.hint{min-height:1.4em;margin-top:8px;color:var(--muted);font-size:.875rem}
+
+.reviews-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px;margin-bottom:18px}
+.rating-link{font-weight:700;color:var(--call)}
+.reviews{display:grid;gap:16px;margin:0;padding:0;list-style:none}
+.review{padding:18px;border-radius:10px;background:var(--surface);border:1px solid var(--line)}
+.review blockquote{margin:0 0 12px;font-size:.95rem;color:#E5E7EB}
+.review figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;font-size:.875rem;color:var(--muted)}
+.review figcaption b{color:var(--ink)}
+
+.where-grid{display:grid;gap:20px}
+.addr{font-size:1.125rem;font-weight:800;margin-bottom:4px}
+.where-grid h3{font-size:.9375rem;margin:14px 0 4px;color:var(--muted)}
+.where-grid h3:first-child{margin-top:0}
+.where-grid .tbl td:last-child{color:var(--ink)}
+.map-link{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;font-weight:700;color:var(--tg)}
+
+.foot{padding:20px 0 28px;border-top:1px solid var(--line);color:var(--muted);font-size:.875rem}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:center}
+.foot b{color:var(--ink)}
+.foot a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+
+.bar{position:fixed;inset:auto 0 0 0;z-index:20;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 14px calc(8px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--bg)}
+.bar .btn{min-height:50px;padding:8px 10px;font-size:.9375rem}
+
+@media (min-width:600px){
+  .wrap{padding:0 24px}
+  .actions{display:flex;flex-wrap:wrap}
+  .actions .btn{padding:10px 22px}
+  .where-grid{grid-template-columns:1.15fr 1fr;gap:32px}
+}
+@media (min-width:760px){
+  html{scroll-padding-bottom:16px}
+  body{padding-bottom:0}
+  .bar{display:none}
+  .hero{padding:44px 0 48px}
+  .sec{padding:46px 0}
+  .price-cols{grid-template-columns:1.35fr 1fr;gap:36px}
+  .order-grid{grid-template-columns:.85fr 1.35fr;gap:36px;align-items:start}
+  .reviews{grid-template-columns:repeat(3,1fr);gap:18px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></symbol>
+<symbol id="i-tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.3 13.1l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></symbol>
+</svg>
+<a class="skip" href="#main">Перейти к содержимому</a>
+
+<header class="top">
+  <div class="wrap">
+    <span class="brand">Айплюс сервис</span>
+    <a class="top-phone" href="tel:+79055554464">+7 (905) 555-44-64</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="title">
+    <div class="wrap">
+      <div class="hero-top">
+        <p class="hours-flag">24/7 · Работаем круглосуточно (по предварительному звонку)</p>
+        <a class="hero-rating" href="#otzyvy"><b>5.0</b> на 2ГИС · 54 оценки</a>
+      </div>
+      <h1 id="title">Ремонт iPhone, MacBook и&nbsp;ноутбуков круглосуточно</h1>
+      <p class="lead">Мастерская на Малой Пироговской, в 5 минутах пешком от метро Спортивная. Залитый ночью ноутбук или телефон можно привезти в любое время, только позвоните заранее.</p>
+      <div class="hero-where">
+        <span>Малая Пироговская улица, 27 к2, цокольный этаж</span>
+        <span>м. Спортивная (5 мин) · МЦК Лужники (10 мин)</span>
+        <a href="#adres">Схема и ориентиры</a>
+      </div>
+      <div class="actions">
+        <a class="btn btn-call" href="tel:+79055554464"><svg aria-hidden="true"><use href="#i-phone"/></svg>Позвонить в мастерскую</a>
+        <a class="btn btn-tg" href="https://t.me/iplus_msk" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-tg"/></svg>Написать в Telegram</a>
+        <a class="btn btn-wa" href="https://wa.me/79683330009" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="ceny" aria-labelledby="ceny-title">
+    <div class="wrap">
+      <h2 id="ceny-title">Цены на чистку после воды и ремонт звука</h2>
+      <p class="sub">Здесь часть прайса мастерской, всего в нём 71 позиция. Стоимость другого ремонта уточните по телефону или в Telegram, назвав модель.</p>
+
+      <div class="tabs" role="tablist" aria-label="Категории прайса">
+        <button class="tab" type="button" role="tab" aria-selected="true" data-filter="all">Все услуги</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="water">Чистка от воды и коррозии</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="audio">Замена аудиокодека</button>
+      </div>
+
+      <div class="price-cols">
+        <div class="tbl-group" data-cat="water">
+          <h3>Чистка от воды и коррозии</h3>
+          <table class="tbl">
+            <tbody>
+              <tr><td>MacBook Pro</td><td>6&nbsp;500&nbsp;₽</td></tr>
+              <tr><td>MacBook Air</td><td>4&nbsp;500&nbsp;₽</td></tr>
+              <tr><td>Ноутбук, флагманская модель</td><td>6&nbsp;500&nbsp;₽</td></tr>
+              <tr><td>Ноутбук, бюджетная модель</td><td>4&nbsp;000&nbsp;₽</td></tr>
+              <tr><td>iPhone 13–14</td><td>6&nbsp;500&nbsp;₽</td></tr>
+              <tr><td>iPhone X–12</td><td>3&nbsp;000&nbsp;₽</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="tbl-group" data-cat="audio">
+          <h3>Замена аудиокодека</h3>
+          <table class="tbl">
+            <tbody>
+              <tr><td>iPhone 13</td><td>7&nbsp;500&nbsp;₽</td></tr>
+              <tr><td>iPhone 14</td><td>9&nbsp;500&nbsp;₽</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec order-sec" id="zayavka" aria-labelledby="order-title">
+    <div class="wrap order-grid">
+      <div>
+        <h2 id="order-title">Заявка в Telegram за минуту</h2>
+        <p class="sub">Отметьте устройство и поломку. Сообщение откроется в чате мастерской, останется нажать «Отправить».</p>
+      </div>
+      <form id="order" data-tg="https://t.me/iplus_msk" data-shop="Айплюс сервис" novalidate>
+        <fieldset>
+          <legend>Устройство</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="device" value="iPhone"><span>iPhone</span></label>
+            <label class="chip"><input type="radio" name="device" value="Android"><span>Android</span></label>
+            <label class="chip"><input type="radio" name="device" value="Ноутбук / MacBook"><span>Ноутбук / MacBook</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Что случилось</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="issue" value="Попала вода"><span>Попала вода</span></label>
+            <label class="chip"><input type="radio" name="issue" value="Не включается"><span>Не включается</span></label>
+            <label class="chip"><input type="radio" name="issue" value="Нет звука или микрофона"><span>Нет звука или микрофона</span></label>
+            <label class="chip"><input type="radio" name="issue" value="Разбит экран"><span>Разбит экран</span></label>
+            <label class="chip"><input type="radio" name="issue" value="Не заряжается"><span>Не заряжается</span></label>
+            <label class="chip"><input type="radio" name="issue" value="Другое"><span>Другое</span></label>
+          </div>
+        </fieldset>
+        <label class="field-label" for="details">Модель и подробности <span class="opt">(необязательно)</span></label>
+        <input class="input" id="details" name="details" type="text" autocomplete="off" placeholder="Например: MacBook Air 2020, пролил чай">
+        <div class="preview">
+          <p class="preview-label">Текст сообщения</p>
+          <p class="msg is-empty" id="msg-preview" aria-live="polite">Выберите устройство и поломку, здесь появится готовый текст.</p>
+        </div>
+        <p class="err" id="order-err" role="alert" hidden></p>
+        <div class="form-actions">
+          <button class="btn btn-tg" type="submit"><svg aria-hidden="true"><use href="#i-tg"/></svg>Открыть Telegram с текстом</button>
+          <button class="btn btn-line" type="button" id="copy" disabled>Скопировать текст</button>
+        </div>
+        <p class="hint" id="copy-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="sec" id="otzyvy" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="reviews-head">
+        <h2 id="reviews-title">Отзывы клиентов на 2ГИС</h2>
+        <a class="rating-link" href="https://2gis.ru/moscow/firm/70000001059981153" target="_blank" rel="noopener">Рейтинг 5.0 · 54 оценки и 48 отзывов на 2ГИС</a>
+      </div>
+      <ul class="reviews">
+        <li class="review">
+          <figure style="margin:0">
+            <blockquote><p>«17.10.25 около 21:00 вечера пролила воду на ноутбук. Айплюс - единственная организация, которая работала круглосуточно и мастера готовы были сразу его починить. Приехала. Минут за 40 всё прочистили, починили, показали, что с ноутбуком. Плюсом: поменяли сразу и защитное стекло на телефоне. Работали Роман и Али. Очень вежливые. Спасибо им за оперативность с ремонтом.»</p></blockquote>
+            <figcaption><b>Налина Никулина</b><time datetime="2025-10-27">27 октября 2025</time></figcaption>
+          </figure>
+        </li>
+        <li class="review">
+          <figure style="margin:0">
+            <blockquote><p>«Хочу выразить огромную благодарность данному сервису! Изначально я был убежден, что мой телефон не подлежит ремонту и придется приобретать новый. Однако специалисты сервиса не просто восстановили его, а сделали это оперативно и безупречно. Телефон теперь работает как новый, никаких нареканий нет. Отдельно хочется отметить прозрачную ценовую политику и высокий профессионализм команды. Приятным бонусом является предоставление гарантии на выполненные работы. Однозначно рекомендую!»</p></blockquote>
+            <figcaption><b>Саша Степнов</b><time datetime="2026-01-26">26 января 2026</time></figcaption>
+          </figure>
+        </li>
+        <li class="review">
+          <figure style="margin:0">
+            <blockquote><p>«Очень хороший сервисный центр, в 1 час ночи приняли утопленный макбук, за день провели диагностику и починили, за не очень дорогую цену, буду обращаться и впредь!»</p></blockquote>
+            <figcaption><b>Анара Ачитаева</b><time datetime="2024-12-10">10 декабря 2024</time></figcaption>
+          </figure>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="adres" aria-labelledby="where-title">
+    <div class="wrap">
+      <h2 id="where-title">Как нас найти</h2>
+      <p class="sub">Вход в цокольный этаж корпуса 2.</p>
+      <div class="where-grid">
+        <div>
+          <p class="addr">Малая Пироговская улица, 27 к2, цокольный этаж</p>
+          <p style="color:var(--muted)">Хамовники, Москва, 119435</p>
+          <h3>Время работы</h3>
+          <p>Круглосуточно, приём по предварительному звонку: <a href="tel:+79055554464">+7 (905) 555-44-64</a></p>
+          <a class="map-link" href="https://2gis.ru/moscow/firm/70000001059981153" target="_blank" rel="noopener">Открыть карточку на 2ГИС</a>
+        </div>
+        <div>
+          <h3>От метро пешком</h3>
+          <table class="tbl">
+            <tbody>
+              <tr><td>м. Спортивная</td><td>5 мин, 450 м</td></tr>
+              <tr><td>МЦК Лужники</td><td>10 мин, 900 м</td></tr>
+              <tr><td>м. Фрунзенская</td><td>18 мин, 1,5 км</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span><b>Айплюс сервис</b> · Малая Пироговская улица, 27 к2, Москва</span>
+    <a href="tel:+79055554464">+7 (905) 555-44-64</a>
+  </div>
+</footer>
+
+<nav class="bar" aria-label="Быстрая связь">
+  <a class="btn btn-call" href="tel:+79055554464"><svg aria-hidden="true"><use href="#i-phone"/></svg>Позвонить</a>
+  <a class="btn btn-tg" href="https://t.me/iplus_msk" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-tg"/></svg>Telegram</a>
+</nav>
+
+<script>
+(function () {
+  var tabs = document.querySelectorAll('.tab[data-filter]');
+  var groups = document.querySelectorAll('.tbl-group[data-cat]');
+  if (tabs.length && groups.length) {
+    var applyFilter = function (cat) {
+      tabs.forEach(function (t) { t.setAttribute('aria-selected', t.dataset.filter === cat ? 'true' : 'false'); });
+      groups.forEach(function (g) { g.classList.toggle('is-hidden', cat !== 'all' && g.dataset.cat !== cat); });
+    };
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () { applyFilter(tab.dataset.filter); });
+      tab.addEventListener('keydown', function (e) {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        e.preventDefault();
+        var next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+        next.focus();
+        applyFilter(next.dataset.filter);
+      });
+    });
+  }
+
+  var form = document.getElementById('order');
+  if (!form) return;
+  var preview = document.getElementById('msg-preview');
+  var err = document.getElementById('order-err');
+  var copyBtn = document.getElementById('copy');
+  var copyStatus = document.getElementById('copy-status');
+  var emptyText = preview.textContent;
+  var picked = function (name) { var el = form.querySelector('input[name="' + name + '"]:checked'); return el ? el.value : ''; };
+  var buildMessage = function () {
+    var device = picked('device');
+    var issue = picked('issue');
+    if (!device || !issue) return '';
+    var details = form.elements.details.value.trim();
+    var lines = ['Здравствуйте! Пишу с сайта «' + form.dataset.shop + '».', 'Устройство: ' + device, 'Поломка: ' + issue.charAt(0).toLowerCase() + issue.slice(1)];
+    if (details) lines.push('Модель и подробности: ' + details);
+    lines.push('Подскажите, сколько будет стоить ремонт и когда можно привезти?');
+    return lines.join('\n');
+  };
+  var update = function () {
+    var msg = buildMessage();
+    preview.textContent = msg || emptyText;
+    preview.classList.toggle('is-empty', !msg);
+    copyBtn.disabled = !msg;
+    copyStatus.textContent = '';
+    if (msg) err.hidden = true;
+  };
+  form.addEventListener('change', update);
+  form.addEventListener('input', update);
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var missing = !picked('device') ? 'device' : (!picked('issue') ? 'issue' : '');
+    if (missing) {
+      err.textContent = missing === 'device' ? 'Выберите устройство: iPhone, Android или ноутбук.' : 'Отметьте, что случилось. Если подходящего варианта нет, выберите «Другое».';
+      err.hidden = false;
+      form.querySelector('input[name="' + missing + '"]').focus();
+      return;
+    }
+    var base = form.dataset.tg;
+    var link = document.createElement('a');
+    link.href = base + (base.indexOf('?') === -1 ? '?' : '&') + 'text=' + encodeURIComponent(buildMessage());
+    link.target = '_blank';
+    link.rel = 'noopener';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+  });
+  copyBtn.addEventListener('click', function () {
+    var msg = buildMessage();
+    var done = function () { copyStatus.textContent = 'Текст скопирован. Вставьте его в чат с мастером.'; };
+    var fail = function () { copyStatus.textContent = 'Не получилось скопировать. Выделите текст выше и скопируйте вручную.'; };
+    if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(msg).then(done, fail); return; }
+    var area = document.createElement('textarea');
+    area.value = msg; area.setAttribute('readonly', ''); area.style.position = 'fixed'; area.style.opacity = '0';
+    document.body.appendChild(area); area.select();
+    try { document.execCommand('copy') ? done() : fail(); } catch (x) { fail(); }
+    area.remove();
+  });
+  update();
+})();
+</script>
+</body>
+</html>
